@@ -37,9 +37,6 @@
 [submodule "bonn_shutter"]
 	path = bonn_shutter
 	url = https://github.com/COO-Utilities/bonn_shutter
-[submodule "coreward"]
-	path = coreward
-	url = https://github.com/COO-Utilities/coreward
 [submodule "galil"]
 	path = galil
 	url = https://github.com/COO-Utilities/galil
@@ -76,6 +73,3 @@
 [submodule "srs"]
 	path = srs
 	url = https://github.com/COO-Utilities/srs
-[submodule "stellarnet"]
-	path = stellarnet
-	url = https://github.com/COO-Utilities/stellarnet
