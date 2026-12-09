@@ -73,3 +73,6 @@
 [submodule "srs"]
 	path = srs
 	url = https://github.com/COO-Utilities/srs
+[submodule "logtel"]
+	path = logtel
+	url = https://github.com/COO-Utilities/logtel
