@@ -28,12 +28,32 @@ jobs:
           set -e
           echo ">>> Entering $name at $path"
           if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
-          if [ -f pyproject.toml ]; then
-            pip install -e .
+          pkg=""
+          if [ -f pyproject.toml ]; then pkg=.; elif [ -f python/pyproject.toml ]; then pkg=./python; fi
+          if [ -n "$pkg" ]; then
+            pip install -e "$pkg" || echo "::warning::editable install of $path failed; its tests run without it"
           fi
         '
 
+    # Each submodule is tested from its own root, as it is in its own repo: run
+    # together, one repo's directory shadows another's installed package of the
+    # same name (e.g. hardware_device_base).
     - name: Test
       run: |
         source .venv/bin/activate
-        pytest
+        failed=""
+        for path in $(git config --file .gitmodules --get-regexp '\.path$' | awk '{print $2}'); do
+          echo "::group::$path"
+          status=0
+          (cd "$path" && timeout 600 pytest) || status=$?
+          echo "::endgroup::"
+          # 5 = no tests collected
+          if [ "$status" -ne 0 ] && [ "$status" -ne 5 ]; then
+            echo "::error::tests failed in $path (exit $status)"
+            failed="$failed $path"
+          fi
+        done
+        if [ -n "$failed" ]; then
+          echo "Failed:$failed"
+          exit 1
+        fi

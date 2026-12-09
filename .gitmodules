@@ -31,3 +31,45 @@
 [submodule "xeryon"]
 	path = xeryon
 	url = https://github.com/COO-Utilities/xeryon
+[submodule "bmc_dm"]
+	path = bmc_dm
+	url = https://github.com/COO-Utilities/bmc_dm
+[submodule "bonn_shutter"]
+	path = bonn_shutter
+	url = https://github.com/COO-Utilities/bonn_shutter
+[submodule "galil"]
+	path = galil
+	url = https://github.com/COO-Utilities/galil
+[submodule "hardware_device_base"]
+	path = hardware_device_base
+	url = https://github.com/COO-Utilities/hardware_device_base
+[submodule "hispec-fiber-switcher"]
+	path = hispec-fiber-switcher
+	url = https://github.com/COO-Utilities/hispec-fiber-switcher
+[submodule "libby-camerad"]
+	path = libby-camerad
+	url = https://github.com/COO-Utilities/libby-camerad
+[submodule "lightel"]
+	path = lightel
+	url = https://github.com/COO-Utilities/lightel
+[submodule "lihan"]
+	path = lihan
+	url = https://github.com/COO-Utilities/lihan
+[submodule "nuvu"]
+	path = nuvu
+	url = https://github.com/COO-Utilities/nuvu
+[submodule "pdu"]
+	path = pdu
+	url = https://github.com/COO-Utilities/pdu
+[submodule "pfeiffer"]
+	path = pfeiffer
+	url = https://github.com/COO-Utilities/pfeiffer
+[submodule "pycamerad"]
+	path = pycamerad
+	url = https://github.com/COO-Utilities/pycamerad
+[submodule "schott"]
+	path = schott
+	url = https://github.com/COO-Utilities/schott
+[submodule "srs"]
+	path = srs
+	url = https://github.com/COO-Utilities/srs
