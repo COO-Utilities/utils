@@ -3,7 +3,7 @@
 [![Test all](https://github.com/COO-Utilities/utils/actions/workflows/test_all.yml/badge.svg?branch=main)](https://github.com/COO-Utilities/utils/actions/workflows/test_all.yml)
 [![Pylint](https://github.com/COO-Utilities/utils/actions/workflows/pylint.yml/badge.svg?branch=main)](https://github.com/COO-Utilities/utils/actions/workflows/pylint.yml)
 ![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue)
-![Utilities](https://img.shields.io/badge/utilities-25-informational)
+![Utilities](https://img.shields.io/badge/utilities-26-informational)
 
 An umbrella repository that collects the low-level hardware utilities of the
 [COO-Utilities](https://github.com/COO-Utilities) organization as git submodules,
@@ -86,6 +86,12 @@ The **Latest tag** column is read live from each utility's repository.
 | --- | --- | --- | --- |
 | [onewire](https://github.com/COO-Utilities/onewire) | EDS OW-SERVER with OW-ENV environmental sensors | ![tag](https://img.shields.io/github/v/tag/COO-Utilities/onewire?sort=semver&label=) | ![commit](https://img.shields.io/github/last-commit/COO-Utilities/onewire?label=) |
 | [pdu](https://github.com/COO-Utilities/pdu) | Eaton EMAT, DLI DC3 and WTI NPS PDUs; APC UPS (SNMP) | ![tag](https://img.shields.io/github/v/tag/COO-Utilities/pdu?sort=semver&label=) | ![commit](https://img.shields.io/github/last-commit/COO-Utilities/pdu?label=) |
+
+### Telemetry
+
+| Utility | Hardware / purpose | Latest tag | Last commit |
+| --- | --- | --- | --- |
+| [logtel](https://github.com/COO-Utilities/logtel) | Logs telemetry to InfluxDB | ![tag](https://img.shields.io/github/v/tag/COO-Utilities/logtel?sort=semver&label=) | ![commit](https://img.shields.io/github/last-commit/COO-Utilities/logtel?label=) |
 
 ## Getting started
 
